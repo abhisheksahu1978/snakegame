@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Abhishek Kumar - Full Stack Developer, GenAI Enthusiast & Problem Solver. CSE Student building cutting-edge web applications."/>
+<meta name="keywords" content="Abhishek Kumar, Full Stack Developer, React, Node.js, GenAI, Web Developer Portfolio"/>
+<title>Abhishek Kumar — Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<canvas id="particles"></canvas>
+
+<div id="loader">
+<div class="loader-logo">AK.</div>
+<div class="loader-text">INITIALIZING PORTFOLIO</div>
+<div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+</div>
+
+<div class="mobile-menu" id="mobileMenu">
+<a href="#hero" onclick="closeMobile()">Home</a>
+<a href="#about" onclick="closeMobile()">About</a>
+<a href="#skills" onclick="closeMobile()">Skills</a>
+<a href="#projects" onclick="closeMobile()">Projects</a>
+<a href="#experience" onclick="closeMobile()">Experience</a>
+<a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<nav id="navbar">
+<div class="nav-logo">AK.</div>
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#github">GitHub</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div style="display:flex;align-items:center;gap:1rem;">
+<button class="theme-toggle" onclick="toggleTheme()" id="themeBtn">🌙 Dark</button>
+<button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+<div class="hamburger" id="hamburger" onclick="toggleMobile()">
+<span></span><span></span><span></span>
+</div>
+</div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+<div class="hero-bg">
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+</div>
+<div class="hero-grid">
+<div class="hero-content">
+<div class="hero-badge"><span></span><span>Available for Opportunities</span></div>
+<h1 class="hero-name">Abhishek<br/><span>Kumar</span></h1>
+<div class="hero-role">
+<span class="typing-prefix">&gt; </span>
+<span class="typed-text" id="typedText">Full Stack Developer</span>
+<span class="cursor-blink"></span>
+</div>
+<p class="hero-desc">CSE student and aspiring Full Stack Developer crafting elegant digital experiences. Passionate about building scalable web applications and exploring the frontiers of Generative AI.</p>
+<div class="hero-btns">
+<a href="#" class="btn-primary" onclick="downloadResume(event)">⬇ Download Resume</a>
+<a href="#contact" class="btn-outline">✉ Contact Me</a>
+</div>
+<div class="hero-stats">
+<div class="stat-item"><div class="num" data-target="15">0</div><div class="label">Projects Built</div></div>
+<div class="stat-item"><div class="num" data-target="500">0</div><div class="label">Problems Solved</div></div>
+<div class="stat-item"><div class="num" data-target="10">0</div><div class="label">Technologies</div></div>
+</div>
+</div>
+<div class="hero-visual">
+<div class="hero-img-wrap">
+<div class="hero-img-bg"></div>
+<div class="hero-img-ring"></div>
+<div class="hero-img-ring2"></div>
+<div class="avatar-placeholder">AK</div>
+<div class="hero-img-card" style="bottom:-20px;right:-30px;">
+<div class="card-icon">🚀</div>
+<div class="card-info"><div class="clabel">Current Status</div><div class="cval">Building Things</div></div>
+</div>
+<div class="hero-img-card hero-img-card2" style="top:-15px;left:-30px;">
+<div class="card-icon">🎓</div>
+<div class="card-info"><div class="clabel">Degree</div><div class="cval">CSE Student</div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about" style="max-width:1400px;">
+<div class="about-grid">
+<div class="about-img-wrap reveal">
+<div class="about-card">
+<div class="section-tag">🎓 Education</div>
+<div class="edu-item">
+<div class="edu-icon">🏫</div>
+<div><div class="edu-school">Bachelor of Technology — CSE</div><div class="edu-deg">Computer Science & Engineering</div><div class="edu-yr">2022 — 2026</div></div>
+</div>
+<div class="edu-item">
+<div class="edu-icon">📚</div>
+<div><div class="edu-school">Senior Secondary (XII)</div><div class="edu-deg">Science — Physics, Chemistry, Math</div><div class="edu-yr">2020 — 2022</div></div>
+</div>
+<div class="edu-item">
+<div class="edu-icon">🏆</div>
+<div><div class="edu-school">Secondary (X)</div><div class="edu-deg">CBSE Board</div><div class="edu-yr">Completed 2020</div></div>
+</div>
+<div class="counter-grid">
+<div class="counter-card"><div class="counter-num" data-target="15">0+</div><div class="counter-label">Projects</div></div>
+<div class="counter-card"><div class="counter-num" data-target="500">0+</div><div class="counter-label">LeetCode</div></div>
+<div class="counter-card"><div class="counter-num" data-target="8">0+</div><div class="counter-label">Certifications</div></div>
+<div class="counter-card"><div class="counter-num" data-target="2">0+</div><div class="counter-label">Years Coding</div></div>
+</div>
+</div>
+</div>
+<div class="reveal reveal-delay-2">
+<div class="section-tag">👨‍💻 About Me</div>
+<h2 class="section-title">Crafting Digital<br/><span style="background:var(--grad1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Experiences</span></h2>
+<p style="color:var(--text2);line-height:1.9;margin-bottom:1.2rem;">Hi! I'm Abhishek Kumar, a passionate Computer Science Engineering student with a deep love for Full Stack Development and Generative AI. I thrive at the intersection of creativity and code — turning complex problems into elegant, user-friendly solutions.</p>
+<p style="color:var(--text2);line-height:1.9;margin-bottom:1.2rem;">My journey into tech started with curiosity and has evolved into a relentless pursuit of building impactful products. Whether it's crafting responsive frontends with React, designing robust APIs with Node.js, or experimenting with AI models — I'm always pushing boundaries.</p>
+<p style="color:var(--text2);line-height:1.9;margin-bottom:2rem;">I'm currently seeking internship and full-time opportunities where I can contribute, learn, and grow as a developer. Let's build something amazing together.</p>
+<div style="display:flex;flex-wrap:wrap;gap:.8rem;">
+<span class="proj-tag">🎯 Problem Solver</span><span class="proj-tag">⚡ Fast Learner</span><span class="proj-tag">🤝 Team Player</span><span class="proj-tag">🔥 Open Source</span><span class="proj-tag">🤖 AI Enthusiast</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ═══ SKILLS ═══ -->
+<section id="skills">
+<div class="reveal" style="text-align:center;">
+<div class="section-tag">⚡ Tech Stack</div>
+<h2 class="section-title">Skills & <span style="background:var(--grad2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Technologies</span></h2>
+<p class="section-sub" style="margin:0 auto 0;">Tools and technologies I use to bring ideas to life.</p>
+</div>
+<div class="skills-grid">
+<div class="skill-card reveal reveal-delay-1"><span class="skill-icon">🌐</span><div class="skill-name">HTML5</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="95"></div></div><div class="skill-pct">95%</div></div>
+<div class="skill-card reveal reveal-delay-1"><span class="skill-icon">🎨</span><div class="skill-name">CSS3</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="90"></div></div><div class="skill-pct">90%</div></div>
+<div class="skill-card reveal reveal-delay-2"><span class="skill-icon">⚡</span><div class="skill-name">JavaScript</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div><div class="skill-pct">85%</div></div>
+<div class="skill-card reveal reveal-delay-2"><span class="skill-icon">⚛️</span><div class="skill-name">React</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="82"></div></div><div class="skill-pct">82%</div></div>
+<div class="skill-card reveal reveal-delay-3"><span class="skill-icon">🟢</span><div class="skill-name">Node.js</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="78"></div></div><div class="skill-pct">78%</div></div>
+<div class="skill-card reveal reveal-delay-3"><span class="skill-icon">🚂</span><div class="skill-name">Express.js</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div><div class="skill-pct">75%</div></div>
+<div class="skill-card reveal reveal-delay-1"><span class="skill-icon">🍃</span><div class="skill-name">MongoDB</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="72"></div></div><div class="skill-pct">72%</div></div>
+<div class="skill-card reveal reveal-delay-2"><span class="skill-icon">☕</span><div class="skill-name">Java</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div><div class="skill-pct">80%</div></div>
+<div class="skill-card reveal reveal-delay-3"><span class="skill-icon">🗄️</span><div class="skill-name">SQL</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="70"></div></div><div class="skill-pct">70%</div></div>
+<div class="skill-card reveal reveal-delay-1"><span class="skill-icon">🐙</span><div class="skill-name">Git & GitHub</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div><div class="skill-pct">88%</div></div>
+<div class="skill-card reveal reveal-delay-2"><span class="skill-icon">🤖</span><div class="skill-name">AI Tools</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div><div class="skill-pct">85%</div></div>
+</div>
+</section>
+
+<!-- ═══ PROJECTS ═══ -->
+<section id="projects">
+<div class="reveal">
+<div class="section-tag">🛠️ Portfolio</div>
+<h2 class="section-title">Featured <span style="background:var(--grad3);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Projects</span></h2>
+<p class="section-sub">A curated selection of projects that showcase my skills and passion for building.</p>
+</div>
+<div class="projects-grid">
+<div class="proj-card reveal reveal-delay-1">
+<div class="proj-thumb proj-thumb-1">🌐</div>
+<div class="proj-body">
+<div class="proj-tags"><span class="proj-tag">React</span><span class="proj-tag">Tailwind</span><span class="proj-tag">Framer Motion</span></div>
+<h3 class="proj-title">Portfolio Website</h3>
+<p class="proj-desc">A modern, animated personal portfolio with glassmorphism effects, 3D elements, typing animations and smooth scroll transitions. Fully responsive across all devices.</p>
+<div class="proj-links"><a href="#" class="proj-link live">🚀 Live Demo</a><a href="#" class="proj-link gh">🐙 GitHub</a></div>
+</div>
+</div>
+<div class="proj-card reveal reveal-delay-2">
+<div class="proj-thumb proj-thumb-2">🌤️</div>
+<div class="proj-body">
+<div class="proj-tags"><span class="proj-tag">React</span><span class="proj-tag">OpenWeather API</span><span class="proj-tag">CSS</span></div>
+<h3 class="proj-title">Weather App</h3>
+<p class="proj-desc">Real-time weather application with location-based forecasts, 5-day predictions, animated weather icons and an intuitive UI built with React and the OpenWeatherMap API.</p>
+<div class="proj-links"><a href="#" class="proj-link live">🚀 Live Demo</a><a href="#" class="proj-link gh">🐙 GitHub</a></div>
+</div>
+</div>
+<div class="proj-card reveal reveal-delay-3">
+<div class="proj-thumb proj-thumb-3">🛒</div>
+<div class="proj-body">
+<div class="proj-tags"><span class="proj-tag">MERN Stack</span><span class="proj-tag">Stripe</span><span class="proj-tag">Redux</span></div>
+<h3 class="proj-title">E-Commerce Website</h3>
+<p class="proj-desc">Full-featured e-commerce platform with product catalog, cart management, Stripe payment integration, user authentication, and an admin dashboard.</p>
+<div class="proj-links"><a href="#" class="proj-link live">🚀 Live Demo</a><a href="#" class="proj-link gh">🐙 GitHub</a></div>
+</div>
+</div>
+<div class="proj-card reveal reveal-delay-1">
+<div class="proj-thumb proj-thumb-4">📊</div>
+<div class="proj-body">
+<div class="proj-tags"><span class="proj-tag">Java</span><span class="proj-tag">MySQL</span><span class="proj-tag">Spring Boot</span></div>
+<h3 class="proj-title">Student Management System</h3>
+<p class="proj-desc">Comprehensive student management application with CRUD operations, attendance tracking, grade management, and report generation built with Java Spring Boot and MySQL.</p>
+<div class="proj-links"><a href="#" class="proj-link live">🚀 Live Demo</a><a href="#" class="proj-link gh">🐙 GitHub</a></div>
+</div>
+</div>
+<div class="proj-card reveal reveal-delay-2">
+<div class="proj-thumb proj-thumb-5">🤖</div>
+<div class="proj-body">
+<div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">OpenAI API</span><span class="proj-tag">React</span><span class="proj-tag">FastAPI</span></div>
+<h3 class="proj-title">AI Chatbot</h3>
+<p class="proj-desc">Intelligent conversational AI chatbot powered by OpenAI's GPT API with context-aware responses, conversation history, custom personas, and a sleek chat interface.</p>
+<div class="proj-links"><a href="#" class="proj-link live">🚀 Live Demo</a><a href="#" class="proj-link gh">🐙 GitHub</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ═══ EXPERIENCE ═══ -->
+<section id="experience">
+<div class="reveal">
+<div class="section-tag">📋 Journey</div>
+<h2 class="section-title">Experience & <span style="background:var(--grad1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Achievements</span></h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;" class="exp-grid">
+<div>
+<h3 style="font-family:'Syne',sans-serif;font-size:1.1rem;color:var(--text2);margin-bottom:2rem;font-weight:600;letter-spacing:.05em;">TIMELINE</h3>
+<div class="timeline">
+<div class="tl-item reveal"><div class="tl-dot"></div>
+<div class="tl-card"><div class="tl-year">2024 — PRESENT</div><div class="tl-title">Full Stack Development Projects</div><div class="tl-org">Freelance / Personal Projects</div><div class="tl-desc">Built multiple production-ready web applications using MERN stack. Contributed to open source and participated in hackathons.</div></div>
+</div>
+<div class="tl-item reveal reveal-delay-1"><div class="tl-dot"></div>
+<div class="tl-card"><div class="tl-year">2023</div><div class="tl-title">GenAI & ML Exploration</div><div class="tl-org">Self-Learning & Projects</div><div class="tl-desc">Dived deep into machine learning, NLP, and Generative AI. Built AI-powered applications integrating OpenAI and HuggingFace APIs.</div></div>
+</div>
+<div class="tl-item reveal reveal-delay-2"><div class="tl-dot"></div>
+<div class="tl-card"><div class="tl-year">2022</div><div class="tl-title">Started B.Tech — CSE</div><div class="tl-org">University</div><div class="tl-desc">Began Computer Science Engineering degree. Developed foundations in DSA, OOP, and Web Technologies.</div></div>
+</div>
+</div>
+</div>
+<div>
+<h3 style="font-family:'Syne',sans-serif;font-size:1.1rem;color:var(--text2);margin-bottom:2rem;font-weight:600;letter-spacing:.05em;">CERTIFICATIONS</h3>
+<div class="cert-grid" style="grid-template-columns:1fr 1fr;">
+<div class="cert-card reveal"><div class="cert-icon">🌐</div><div class="cert-name">Full Stack Web Dev</div><div class="cert-issuer">Udemy / Coursera</div></div>
+<div class="cert-card reveal reveal-delay-1"><div class="cert-icon">⚛️</div><div class="cert-name">React Developer</div><div class="cert-issuer">Meta / Facebook</div></div>
+<div class="cert-card reveal reveal-delay-2"><div class="cert-icon">🤖</div><div class="cert-name">GenAI Fundamentals</div><div class="cert-issuer">Google Cloud</div></div>
+<div class="cert-card reveal reveal-delay-3"><div class="cert-icon">☁️</div><div class="cert-name">AWS Cloud Practitioner</div><div class="cert-issuer">Amazon Web Services</div></div>
+<div class="cert-card reveal"><div class="cert-icon">🐍</div><div class="cert-name">Python for Data Science</div><div class="cert-issuer">IBM / Coursera</div></div>
+<div class="cert-card reveal reveal-delay-1"><div class="cert-icon">🗄️</div><div class="cert-name">SQL & Databases</div><div class="cert-issuer">Stanford Online</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ═══ GITHUB ═══ -->
+<section id="github" style="max-width:1400px;">
+<div class="reveal" style="text-align:center;">
+<div class="section-tag">🐙 Open Source</div>
+<h2 class="section-title">GitHub <span style="background:var(--grad2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Activity</span></h2>
+<p class="section-sub" style="margin:0 auto;">Consistent contributor with a passion for open source development.</p>
+</div>
+<div class="github-stats-grid">
+<div class="gh-stat reveal"><div class="gh-stat-num" data-target="500">0</div><div class="gh-stat-label">Total Contributions</div></div>
+<div class="gh-stat reveal reveal-delay-1"><div class="gh-stat-num" data-target="15">0</div><div class="gh-stat-label">Repositories</div></div>
+<div class="gh-stat reveal reveal-delay-2"><div class="gh-stat-num" data-target="120">0</div><div class="gh-stat-label">Commits This Year</div></div>
+<div class="gh-stat reveal reveal-delay-3"><div class="gh-stat-num" data-target="30">0</div><div class="gh-stat-label">Pull Requests</div></div>
+</div>
+<div class="contribution-grid reveal">
+<div class="contrib-title">📊 Contribution Graph — 2024</div>
+<div class="contrib-cells" id="contribGrid"></div>
+</div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services">
+<div class="reveal">
+<div class="section-tag">💼 What I Do</div>
+<h2 class="section-title">Services I <span style="background:var(--grad3);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Offer</span></h2>
+<p class="section-sub">End-to-end digital solutions tailored to your needs.</p>
+</div>
+<div class="services-grid">
+<div class="svc-card reveal reveal-delay-1"><div class="svc-icon">🌐</div><h3 class="svc-title">Web Development</h3><p class="svc-desc">Full-cycle web application development from concept to deployment. Scalable, performant, and maintainable codebases using modern tech stacks.</p></div>
+<div class="svc-card reveal reveal-delay-2"><div class="svc-icon">🎨</div><h3 class="svc-title">Frontend Development</h3><p class="svc-desc">Pixel-perfect, responsive UIs with React, Tailwind CSS, and modern animation libraries. Performance-optimized and accessibility-first designs.</p></div>
+<div class="svc-card reveal reveal-delay-3"><div class="svc-icon">⚙️</div><h3 class="svc-title">Backend Development</h3><p class="svc-desc">Robust REST APIs and server-side solutions with Node.js, Express, and MongoDB. Secure authentication, database design, and cloud deployment.</p></div>
+<div class="svc-card reveal reveal-delay-4"><div class="svc-icon">🤖</div><h3 class="svc-title">AI Integration</h3><p class="svc-desc">Integrating cutting-edge AI capabilities — chatbots, content generation, intelligent search, and custom ML pipelines into your applications.</p></div>
+</div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials">
+<div class="reveal" style="text-align:center;">
+<div class="section-tag">💬 Testimonials</div>
+<h2 class="section-title">What People <span style="background:var(--grad1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Say</span></h2>
+</div>
+<div class="testi-grid">
+<div class="testi-card reveal reveal-delay-1">
+<div class="testi-quote">"</div>
+<div class="stars">★★★★★</div>
+<p class="testi-text">Abhishek delivered a stunning e-commerce platform that exceeded all expectations. His attention to detail, clean code, and proactive communication made the entire process seamless.</p>
+<div class="testi-author"><div class="testi-avatar">RS</div><div><div class="testi-name">Rahul Sharma</div><div class="testi-role">Startup Founder, TechVentures</div></div></div>
+</div>
+<div class="testi-card reveal reveal-delay-2">
+<div class="testi-quote">"</div>
+<div class="stars">★★★★★</div>
+<p class="testi-text">One of the most dedicated and talented developers I've worked with. Abhishek has a rare ability to understand both the technical and business side of problems. Highly recommend!</p>
+<div class="testi-author"><div class="testi-avatar" style="background:var(--grad2);">PG</div><div><div class="testi-name">Priya Gupta</div><div class="testi-role">Senior Dev, CodeCraft Labs</div></div></div>
+</div>
+<div class="testi-card reveal reveal-delay-3">
+<div class="testi-quote">"</div>
+<div class="stars">★★★★★</div>
+<p class="testi-text">Abhishek built our AI chatbot integration that transformed our customer support. His knowledge of both frontend and AI APIs is impressive. A true full stack developer.</p>
+<div class="testi-author"><div class="testi-avatar" style="background:var(--grad3);">AM</div><div><div class="testi-name">Arjun Mehta</div><div class="testi-role">CTO, DataFlow AI</div></div></div>
+</div>
+</div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+<div class="reveal" style="text-align:center;">
+<div class="section-tag">📬 Get In Touch</div>
+<h2 class="section-title">Let's <span style="background:var(--grad1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Connect</span></h2>
+<p class="section-sub" style="margin:0 auto 3rem;">Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-info reveal">
+<div class="contact-info-item"><div class="ci-icon">📧</div><div><div class="ci-label">Email</div><div class="ci-val">abhishek.kumar@email.com</div></div></div>
+<div class="contact-info-item"><div class="ci-icon">📍</div><div><div class="ci-label">Location</div><div class="ci-val">India</div></div></div>
+<div class="contact-info-item"><div class="ci-icon">💼</div><div><div class="ci-label">Status</div><div class="ci-val" style="color:#22c55e;">✦ Open to Opportunities</div></div></div>
+<div class="contact-info-item"><div class="ci-icon">⚡</div><div><div class="ci-label">Response Time</div><div class="ci-val">Within 24 hours</div></div></div>
+<div style="margin-top:2rem;">
+<p style="font-size:.85rem;color:var(--text3);margin-bottom:1rem;">Find me on</p>
+<div class="social-links">
+<a href="https://linkedin.com" class="social-link" title="LinkedIn">💼</a>
+<a href="https://github.com" class="social-link" title="GitHub">🐙</a>
+<a href="https://instagram.com" class="social-link" title="Instagram">📸</a>
+<a href="mailto:abhishek.kumar@email.com" class="social-link" title="Email">📧</a>
+</div>
+</div>
+</div>
+<div class="contact-form reveal reveal-delay-2">
+<div class="form-row">
+<div class="form-group"><label class="form-label">YOUR NAME</label><input type="text" class="form-input" placeholder="John Doe"/></div>
+<div class="form-group"><label class="form-label">YOUR EMAIL</label><input type="email" class="form-input" placeholder="john@example.com"/></div>
+</div>
+<div class="form-group"><label class="form-label">SUBJECT</label><input type="text" class="form-input" placeholder="Project Collaboration"/></div>
+<div class="form-group"><label class="form-label">MESSAGE</label><textarea class="form-textarea" placeholder="Tell me about your project..."></textarea></div>
+<button class="submit-btn" onclick="handleSubmit(event)">✉ Send Message</button>
+<div id="formSuccess" style="display:none;text-align:center;padding:1.5rem;background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.2);border-radius:.7rem;margin-top:1rem;color:#22c55e;font-weight:500;">✅ Message sent! I'll get back to you soon.</div>
+</div>
+</div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+<div class="footer-logo">Abhishek Kumar</div>
+<ul class="footer-links">
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="footer-copy">© 2025 Abhishek Kumar. Crafted with ❤️ & ☕</div>
+</footer>
+
+<script>
+// CUSTOM CURSOR
+const cursor=document.getElementById('cursor'),ring=document.getElementById('cursor-ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cursor.style.left=mx+'px';cursor.style.top=my+'px';});
+function animRing(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animRing);}
+animRing();
+document.querySelectorAll('a,button,.skill-card,.proj-card,.svc-card,.testi-card,.cert-card').forEach(el=>{
+el.addEventListener('mouseenter',()=>{cursor.style.width='18px';cursor.style.height='18px';ring.style.width='60px';ring.style.height='60px';ring.style.borderColor='rgba(99,102,241,0.8)';});
+el.addEventListener('mouseleave',()=>{cursor.style.width='10px';cursor.style.height='10px';ring.style.width='40px';ring.style.height='40px';ring.style.borderColor='rgba(99,102,241,0.5)';});
+});
+
+// LOADER
+window.addEventListener('load',()=>{
+setTimeout(()=>{
+const loader=document.getElementById('loader');
+loader.style.opacity='0';loader.style.transform='scale(1.05)';loader.style.transition='opacity .6s,transform .6s';
+setTimeout(()=>loader.style.display='none',600);
+},2200);
+});
+
+// NAV SCROLL
+window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>80);});
+
+// MOBILE MENU
+function toggleMobile(){document.getElementById('mobileMenu').classList.toggle('open');}
+function closeMobile(){document.getElementById('mobileMenu').classList.remove('open');}
+
+// THEME TOGGLE
+let darkMode=true;
+function toggleTheme(){
+darkMode=!darkMode;
+document.body.classList.toggle('light',!darkMode);
+document.getElementById('themeBtn').textContent=darkMode?'🌙 Dark':'☀️ Light';
+}
+
+// TYPING EFFECT
+const roles=['Full Stack Developer','GenAI Enthusiast','Problem Solver'];
+let ri=0,ci=0,del=false;
+function typeEffect(){
+const el=document.getElementById('typedText');
+const curr=roles[ri];
+if(!del){if(ci<curr.length){el.textContent=curr.slice(0,++ci);setTimeout(typeEffect,80);}else{del=true;setTimeout(typeEffect,2000);}}
+else{if(ci>0){el.textContent=curr.slice(0,--ci);setTimeout(typeEffect,40);}else{del=false;ri=(ri+1)%roles.length;setTimeout(typeEffect,300);}}
+}
+setTimeout(typeEffect,2500);
+
+// SCROLL REVEAL
+const revObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');});},{threshold:.1,rootMargin:'0px 0px -60px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
+
+// COUNTER ANIMATION
+function animCount(el,target,suffix=''){
+let start=0;const step=target/1800*16;
+const t=setInterval(()=>{start=Math.min(start+step,target);el.textContent=Math.floor(start)+suffix;if(start>=target)clearInterval(t);},16);
+}
+const cntObs=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting&&!e.target.dataset.counted){
+e.target.dataset.counted='1';
+animCount(e.target,parseInt(e.target.dataset.target),e.target.parentElement.classList.contains('stat-item')?'+':'');
+}});},{threshold:.5});
+document.querySelectorAll('[data-target]').forEach(el=>cntObs.observe(el));
+
+// SKILL BARS
+const skillObs=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting){const bar=e.target.querySelector('.skill-bar');if(bar&&!bar.dataset.animated){bar.dataset.animated='1';bar.style.width=bar.dataset.width+'%';}}});},{threshold:.3});
+document.querySelectorAll('.skill-card').forEach(el=>skillObs.observe(el));
+
+// GITHUB CONTRIBUTION GRID
+function buildContribGrid(){
+const grid=document.getElementById('contribGrid');
+const levels=['','l1','l2','l3','l4'];
+for(let d=0;d<7;d++){
+const row=document.createElement('div');row.className='contrib-row';
+for(let w=0;w<52;w++){
+const cell=document.createElement('div');
+const r=Math.random();
+cell.className='contrib-cell '+(r<.4?'':r<.6?levels[1]:r<.75?levels[2]:r<.9?levels[3]:levels[4]);
+cell.title=Math.floor(r*8)+' contributions';
+row.appendChild(cell);
+}
+grid.appendChild(row);
+}
+}
+buildContribGrid();
+
+// DOWNLOAD RESUME
+function downloadResume(e){
+e.preventDefault();
+const toast=document.createElement('div');
+toast.style.cssText='position:fixed;bottom:2rem;right:2rem;background:linear-gradient(135deg,#3b82f6,#6366f1);color:#fff;padding:1rem 2rem;border-radius:3rem;z-index:9999;font-family:DM Sans,sans-serif;font-weight:500;box-shadow:0 10px 30px rgba(99,102,241,0.4);';
+toast.textContent='📄 Add your resume PDF and update href!';
+document.body.appendChild(toast);
+setTimeout(()=>{toast.style.opacity='0';toast.style.transition='opacity .4s';setTimeout(()=>toast.remove(),400);},3000);
+}
+
+// CONTACT FORM
+function handleSubmit(e){
+const btn=e.target;btn.disabled=true;btn.textContent='Sending...';
+setTimeout(()=>{btn.style.display='none';document.getElementById('formSuccess').style.display='block';},1500);
+}
+
+// PARTICLES
+const canvas=document.getElementById('particles');
+const ctx=canvas.getContext('2d');
+function resizeCanvas(){canvas.width=window.innerWidth;canvas.height=window.innerHeight;}
+resizeCanvas();window.addEventListener('resize',resizeCanvas);
+const pts=Array.from({length:60},()=>({x:Math.random()*canvas.width,y:Math.random()*canvas.height,r:Math.random()*1.5+.3,dx:(Math.random()-.5)*.3,dy:(Math.random()-.5)*.3,o:Math.random()*.4+.1}));
+function drawP(){
+ctx.clearRect(0,0,canvas.width,canvas.height);
+pts.forEach(p=>{ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=`rgba(99,102,241,${p.o})`;ctx.fill();p.x+=p.dx;p.y+=p.dy;if(p.x<0||p.x>canvas.width)p.dx*=-1;if(p.y<0||p.y>canvas.height)p.dy*=-1;});
+requestAnimationFrame(drawP);
+}
+drawP();
+
+// RESPONSIVE EXP GRID
+const expGrid=document.querySelector('.exp-grid');
+function checkExp(){if(expGrid)expGrid.style.gridTemplateColumns=window.innerWidth<768?'1fr':'1fr 1fr';}
+checkExp();window.addEventListener('resize',checkExp);
+</script>
+</body>
+</html>
